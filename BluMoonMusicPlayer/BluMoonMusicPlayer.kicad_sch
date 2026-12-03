@@ -3076,8 +3076,8 @@
 		(uuid "abda96f8-0f1f-4201-99a5-92c87040b6bb")
 	)
 	(no_connect
-		(at 175.26 101.6)
-		(uuid "ac4fea9b-b1f1-4c0c-8109-53948fefdd1d")
+		(at 175.26 120.65)
+		(uuid "b0b99a76-a95a-4f3a-a2c5-7f65f0ac4bea")
 	)
 	(no_connect
 		(at 138.43 71.12)
@@ -3716,6 +3716,84 @@
 			(project "BluMoonMusicPlayer"
 				(path "/b59e3b46-2496-46d7-a417-c29243701e51"
 					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 175.26 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0879a432-75c9-47e8-bcb5-c28d106f4939")
+		(property "Reference" "#PWR014"
+			(at 175.26 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 175.26 105.41 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 175.26 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d916e72-dc4d-472f-baca-5ac1e2253f4a")
+		)
+		(instances
+			(project "BluMoonMusicPlayer"
+				(path "/b59e3b46-2496-46d7-a417-c29243701e51"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -5728,6 +5806,84 @@
 			(project "BluMoonMusicPlayer"
 				(path "/b59e3b46-2496-46d7-a417-c29243701e51"
 					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 152.4 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc12a751-2374-4fa0-9ab4-f0357f4003e5")
+		(property "Reference" "#PWR015"
+			(at 152.4 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 149.86 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 152.4 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20e00d15-7a30-4586-be32-b6a3d9147a24")
+		)
+		(instances
+			(project "BluMoonMusicPlayer"
+				(path "/b59e3b46-2496-46d7-a417-c29243701e51"
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
