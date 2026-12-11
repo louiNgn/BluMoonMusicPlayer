@@ -6,7 +6,13 @@
 <img width="1067" height="807" alt="image" src="https://github.com/user-attachments/assets/6f7cec07-ff14-41d6-a4f2-15b861987ab0" />
 <img width="1587" height="506" alt="image" src="https://github.com/user-attachments/assets/39bb2396-0968-43a5-9380-4efec582da98" />
 
+The BluMoon MP3 player is a stick-style music player PCB designed for local music playing. The design is inspired by the Snowsky Fiio (As evident by the stick-like shape and top knob) and the Sony NW-S203F, which is an incredibly compact music player that was used in Persona 3 (which was where I came up with the name and the artwork).
 
+The design operates on the ESP-32 S3 Supermini, and utilizes a micro SD card for file storage. The design is rechargable by USB-C, and the entire circuit board itself is designed to be easily solderable.
+
+While a case was originally planned, time constraints made be avoid doing so, and instead focused on designing the PCB. I do plan on reworking the entire design some time in the future, so keep an eye out for that.
+
+Lastly, a big shoutout to Hack Club for pushing me to create something, even though this project is relatively scuffed, I'm happy that I was able to create something that I might actually be able to use.
 
 ## BOM
 |Reference      |Qty|Value                    |Links I used                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |Cost  |
