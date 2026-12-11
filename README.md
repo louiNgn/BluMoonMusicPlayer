@@ -14,6 +14,8 @@ While a case was originally planned, time constraints made be avoid doing so, an
 
 Lastly, a big shoutout to Hack Club for pushing me to create something, even though this project is relatively scuffed, I'm happy that I was able to create something that I might actually be able to use.
 
+USAGE METHOD WILL BE ADDED LATER, AS I'M STILL FIGURING OUT THE BUTTON LAYOUT FOR CONTROLS
+
 ## BOM
 |Reference      |Qty|Value                    |Links I used                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |Cost  |
 |---------------|---|-------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
