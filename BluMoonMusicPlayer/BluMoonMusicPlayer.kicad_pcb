@@ -54,7 +54,7 @@
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
-			(usegerberextensions no)
+			(usegerberextensions yes)
 			(usegerberattributes yes)
 			(usegerberadvancedattributes yes)
 			(creategerberjobfile yes)
@@ -82,9 +82,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "production/")
 		)
 	)
 	(footprint "Display:ER_OLEDM0.91_1x-I2C"
@@ -147,6 +147,12 @@
 		(path "/b2b17c47-2104-4109-bec8-8cfc06e717e7")
 		(sheetname "/")
 		(sheetfile "BluMoonMusicPlayer.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3096,6 +3102,14 @@
 		(path "/cc13eb56-68ad-42f2-9b85-c9540d6d5951")
 		(sheetname "/")
 		(sheetfile "BluMoonMusicPlayer.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "18" "17" "16" "15" "14" "13" "12" "11" "10" "1" "2" "3" "4" "5"
+					"6" "7" "8" "9"
+				)
+			)
+		)
 		(attr through_hole board_only)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4527,6 +4541,14 @@
 		(path "/86f64e74-80d7-4305-a956-357881dc90e8")
 		(sheetname "/")
 		(sheetfile "BluMoonMusicPlayer.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "16" "14" "15" "12" "13" "6" "8" "1" "4" "5" "3" "2" "9" "11" "7"
+					"10"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
