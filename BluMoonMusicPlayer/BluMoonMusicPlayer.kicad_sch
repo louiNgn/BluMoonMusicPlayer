@@ -2401,6 +2401,235 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "PCM_SparkFun-Regulator:AP2112K-3.3"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U3"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "AP2112K-3.3"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "PCM_SparkFun-Semiconductor-Standard:SOT23-5"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PROD_ID" "VREG-12457"
+				(at -1.27 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "VMax" "6V"
+				(at 0 8.89 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "IMax" "600mA"
+				(at 0 6.35 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Iq" "55µA"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SparkFun linear regulator ldo fixed positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23?5*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AP2112K-3.3_1_1"
+				(rectangle
+					(start -5.08 4.445)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PCM_SparkFun-Resistor:R"
 			(pin_numbers
 				(hide yes)
@@ -3026,6 +3255,12 @@
 		(uuid "5a418294-8c8c-4e2d-bbac-fcd0c133c4a0")
 	)
 	(junction
+		(at 129.54 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "751e47cc-48ca-42dd-8765-8d2104580e04")
+	)
+	(junction
 		(at 116.84 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3068,12 +3303,16 @@
 		(uuid "80a36b87-54eb-4ed2-852f-f52f78a2ef40")
 	)
 	(no_connect
-		(at 123.19 162.56)
+		(at 120.65 168.91)
 		(uuid "91d55cbd-1a05-4caf-9339-2b3d5bab5195")
 	)
 	(no_connect
 		(at 175.26 97.79)
 		(uuid "abda96f8-0f1f-4201-99a5-92c87040b6bb")
+	)
+	(no_connect
+		(at 144.78 105.41)
+		(uuid "afc20486-c11d-490d-a8cf-b36b3ecd77eb")
 	)
 	(no_connect
 		(at 175.26 120.65)
@@ -3084,12 +3323,20 @@
 		(uuid "ce730540-780a-4b75-a8a4-7097b5da8031")
 	)
 	(no_connect
+		(at 144.78 116.84)
+		(uuid "d26a22d6-b569-4723-9e5a-45234ea4d42a")
+	)
+	(no_connect
 		(at 138.43 50.8)
 		(uuid "e9693531-049a-4501-8368-29f2ff1978a8")
 	)
 	(no_connect
 		(at 168.91 66.04)
 		(uuid "f538d7a6-ba75-4a1c-8fd7-39dd36d1b83b")
+	)
+	(no_connect
+		(at 144.78 120.65)
+		(uuid "f8c98d73-2104-446f-b921-f3fa027acbb9")
 	)
 	(wire
 		(pts
@@ -3113,13 +3360,23 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 157.48) (xy 134.62 157.48)
+			(xy 120.65 163.83) (xy 129.54 163.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "21397b7b-133b-4bc1-8178-15e74c10a13c")
+		(uuid "0ba95e3f-2bcb-4c67-a9ef-7aea24ce4f35")
+	)
+	(wire
+		(pts
+			(xy 129.54 163.83) (xy 129.54 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f293f9b-8863-4b33-959b-9f253fc634d1")
 	)
 	(wire
 		(pts
@@ -3343,6 +3600,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 163.83) (xy 144.78 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f14769a7-ca0b-42e7-acfa-af27865537c2")
+	)
+	(wire
+		(pts
 			(xy 130.81 135.89) (xy 130.81 128.27)
 		)
 		(stroke
@@ -3370,16 +3637,6 @@
 			(justify left bottom)
 		)
 		(uuid "0f7884f0-9563-44c1-996f-a3b2e19f6a40")
-	)
-	(label "RA"
-		(at 144.78 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "173376c5-6a2e-4594-8f11-acc68bd01c6f")
 	)
 	(label "RA"
 		(at 175.26 113.03 0)
@@ -3461,16 +3718,6 @@
 		)
 		(uuid "49f0a00b-09f2-4fc2-a3ba-f966fb12faca")
 	)
-	(label "SW1"
-		(at 144.78 105.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4aefe395-f01c-432d-8da2-29c0901eb711")
-	)
 	(label "B-"
 		(at 210.566 111.76 180)
 		(effects
@@ -3551,18 +3798,8 @@
 		)
 		(uuid "8b732c20-5a01-468b-8e21-a09a1411d3c9")
 	)
-	(label "RB"
-		(at 144.78 116.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a197141c-73d9-454b-81a8-72b1a947ac10")
-	)
 	(label "OUT+"
-		(at 113.03 160.02 180)
+		(at 110.49 166.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4004,6 +4241,137 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_SparkFun-Regulator:AP2112K-3.3")
+		(at 137.16 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "155cdf39-f54b-4ae5-8a52-f1002d9cf3d5")
+		(property "Reference" "U3"
+			(at 137.16 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AP2112K-3.3"
+			(at 137.16 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_SparkFun-Semiconductor-Standard:SOT23-5"
+			(at 137.16 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+			(at 137.16 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+			(at 137.16 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PROD_ID" "VREG-12457"
+			(at 135.89 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VMax" "6V"
+			(at 137.16 157.48 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IMax" "600mA"
+			(at 137.16 160.02 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Iq" "55µA"
+			(at 137.16 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f565fb2-bf4f-407e-8052-7f495ff8466b")
+		)
+		(pin "2"
+			(uuid "112b4d39-edaf-4b3e-9a81-3fdfdfe3c6d8")
+		)
+		(pin "4"
+			(uuid "715185b0-fb96-4760-85e3-c15aea2fc50c")
+		)
+		(pin "5"
+			(uuid "affdbff5-8614-4fdf-bfb0-a51b6137b871")
+		)
+		(pin "3"
+			(uuid "97373dfe-8464-44e6-93b4-a6a847a8461c")
+		)
+		(instances
+			(project "BluMoonMusicPlayer"
+				(path "/b59e3b46-2496-46d7-a417-c29243701e51"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:GND")
 		(at 209.55 87.63 0)
 		(unit 1)
@@ -4410,7 +4778,7 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-Switch:SPDT_Slide_PTH_11.6x4.0mm")
-		(at 118.11 160.02 0)
+		(at 115.57 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4421,7 +4789,7 @@
 		(fields_autoplaced yes)
 		(uuid "5ecfbbdb-420a-49fb-9ba7-09804f0b6bb8")
 		(property "Reference" "SW2"
-			(at 118.11 152.4 0)
+			(at 115.57 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4431,7 +4799,7 @@
 			)
 		)
 		(property "Value" "SPDT_Slide_PTH_11.6x4.0mm"
-			(at 118.11 154.94 0)
+			(at 115.57 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4441,7 +4809,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Switch:Slide_SPDT_PTH_11.6x4.0mm"
-			(at 118.11 167.64 0)
+			(at 115.57 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4452,7 +4820,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.sparkfun.com/datasheets/Components/Buttons/P040040c.pdf"
-			(at 118.11 170.18 0)
+			(at 115.57 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4463,7 +4831,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 118.11 175.26 0)
+			(at 115.57 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4474,7 +4842,7 @@
 			)
 		)
 		(property "PROD_ID" "SWCH-08261"
-			(at 118.11 172.72 0)
+			(at 115.57 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4485,7 +4853,7 @@
 			)
 		)
 		(property "Mrg Part#" ""
-			(at 118.11 175.26 0)
+			(at 115.57 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6175,6 +6543,84 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 137.16 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d70ae21d-2510-4abc-b23b-883309162eb2")
+		(property "Reference" "#PWR016"
+			(at 137.16 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 137.16 177.8 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 137.16 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8918d832-f499-4f9d-8b87-79f9a62f540c")
+		)
+		(instances
+			(project "BluMoonMusicPlayer"
+				(path "/b59e3b46-2496-46d7-a417-c29243701e51"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:VCC")
 		(at 181.61 105.41 0)
 		(unit 1)
@@ -6332,7 +6778,7 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:VCC")
-		(at 134.62 157.48 0)
+		(at 148.59 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6343,7 +6789,7 @@
 		(fields_autoplaced yes)
 		(uuid "ecfdbe7c-db8a-47f6-9212-9bbad2aec8ac")
 		(property "Reference" "#PWR06"
-			(at 134.62 161.29 0)
+			(at 148.59 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6354,7 +6800,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 134.62 153.67 0)
+			(at 148.59 160.02 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -6364,7 +6810,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 157.48 0)
+			(at 148.59 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6375,7 +6821,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 157.48 0)
+			(at 148.59 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6386,7 +6832,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 134.62 163.83 0)
+			(at 148.59 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
