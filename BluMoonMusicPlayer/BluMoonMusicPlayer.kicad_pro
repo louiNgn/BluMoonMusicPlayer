@@ -524,7 +524,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "production/",
+      "plot": "D:/PCBDesign/BluMoonMusicPlayer/BluMoonMusicPlayer/production/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -738,7 +738,7 @@
         "uuid": "b59e3b46-2496-46d7-a417-c29243701e51"
       }
     ],
-    "used_designators": "U3,#PWR16",
+    "used_designators": "C1-2,#PWR17-18",
     "variants": []
   },
   "sheets": [

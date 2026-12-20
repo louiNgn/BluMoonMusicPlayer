@@ -1219,6 +1219,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:RotaryEncoder_Switch"
 			(pin_names
 				(offset 0.254)
@@ -3243,22 +3398,28 @@
 		(uuid "500b572c-d72c-4f0c-93ba-369abf59c1ea")
 	)
 	(junction
+		(at 124.46 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "048b4744-7b72-404a-8b2e-c79b88e5f722")
+	)
+	(junction
 		(at 120.65 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4ebcdda6-c2fb-4ab5-b40c-14bbc7a9c302")
 	)
 	(junction
+		(at 147.32 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56cb46e5-870b-44dd-86dd-c0b045731806")
+	)
+	(junction
 		(at 222.25 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a418294-8c8c-4e2d-bbac-fcd0c133c4a0")
-	)
-	(junction
-		(at 129.54 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "751e47cc-48ca-42dd-8765-8d2104580e04")
 	)
 	(junction
 		(at 116.84 135.89)
@@ -3277,6 +3438,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ae0e9c9b-406a-4a77-b267-efe59a966e76")
+	)
+	(junction
+		(at 129.54 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc36ef51-9c02-4ed8-9986-92d81e299ff9")
 	)
 	(no_connect
 		(at 168.91 68.58)
@@ -3303,7 +3470,7 @@
 		(uuid "80a36b87-54eb-4ed2-852f-f52f78a2ef40")
 	)
 	(no_connect
-		(at 120.65 168.91)
+		(at 114.3 168.91)
 		(uuid "91d55cbd-1a05-4caf-9339-2b3d5bab5195")
 	)
 	(no_connect
@@ -3360,7 +3527,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 163.83) (xy 129.54 163.83)
+			(xy 114.3 163.83) (xy 124.46 163.83)
 		)
 		(stroke
 			(width 0)
@@ -3510,6 +3677,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 163.83) (xy 129.54 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3bae683-674b-4b9a-aa04-d0bee3d3231d")
+	)
+	(wire
+		(pts
 			(xy 209.55 114.3) (xy 210.566 114.3)
 		)
 		(stroke
@@ -3560,6 +3737,26 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 163.83) (xy 144.78 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfb78e22-1885-4036-8723-3913b3aeaa87")
+	)
+	(wire
+		(pts
+			(xy 147.32 165.1) (xy 147.32 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfc03af3-ab98-4622-82e1-5accac91b58b")
+	)
+	(wire
+		(pts
 			(xy 120.65 102.87) (xy 120.65 113.03)
 		)
 		(stroke
@@ -3577,6 +3774,16 @@
 			(type default)
 		)
 		(uuid "d83b5ed0-7d46-43f0-af37-f8f7b2ab124b")
+	)
+	(wire
+		(pts
+			(xy 124.46 163.83) (xy 124.46 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1a22e3b-3dd5-444a-b0ce-0cf79f3efbe2")
 	)
 	(wire
 		(pts
@@ -3600,7 +3807,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 163.83) (xy 144.78 163.83)
+			(xy 148.59 163.83) (xy 147.32 163.83)
 		)
 		(stroke
 			(width 0)
@@ -3799,7 +4006,7 @@
 		(uuid "8b732c20-5a01-468b-8e21-a09a1411d3c9")
 	)
 	(label "OUT+"
-		(at 110.49 166.37 180)
+		(at 104.14 166.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4778,7 +4985,7 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-Switch:SPDT_Slide_PTH_11.6x4.0mm")
-		(at 115.57 166.37 0)
+		(at 109.22 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4789,7 +4996,7 @@
 		(fields_autoplaced yes)
 		(uuid "5ecfbbdb-420a-49fb-9ba7-09804f0b6bb8")
 		(property "Reference" "SW2"
-			(at 115.57 158.75 0)
+			(at 109.22 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4799,7 +5006,7 @@
 			)
 		)
 		(property "Value" "SPDT_Slide_PTH_11.6x4.0mm"
-			(at 115.57 161.29 0)
+			(at 109.22 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4809,7 +5016,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Switch:Slide_SPDT_PTH_11.6x4.0mm"
-			(at 115.57 173.99 0)
+			(at 109.22 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4820,7 +5027,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.sparkfun.com/datasheets/Components/Buttons/P040040c.pdf"
-			(at 115.57 176.53 0)
+			(at 109.22 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4831,7 +5038,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 115.57 181.61 0)
+			(at 109.22 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4842,7 +5049,7 @@
 			)
 		)
 		(property "PROD_ID" "SWCH-08261"
-			(at 115.57 179.07 0)
+			(at 109.22 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4853,7 +5060,7 @@
 			)
 		)
 		(property "Mrg Part#" ""
-			(at 115.57 181.61 0)
+			(at 109.22 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5604,6 +5811,84 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 147.32 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "94c75b28-883e-4249-bd8a-5cbdfa5de337")
+		(property "Reference" "#PWR018"
+			(at 147.32 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 176.53 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77dc1a0a-8e8c-481d-96f9-a91e19af7d6d")
+		)
+		(instances
+			(project "BluMoonMusicPlayer"
+				(path "/b59e3b46-2496-46d7-a417-c29243701e51"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
 		(at 195.58 76.2 0)
 		(unit 1)
 		(body_style 1)
@@ -6095,6 +6380,84 @@
 			(project "BluMoonMusicPlayer"
 				(path "/b59e3b46-2496-46d7-a417-c29243701e51"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 124.46 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b739d349-7831-4be3-99a9-e8b0bd2ac4f1")
+		(property "Reference" "#PWR017"
+			(at 124.46 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 124.46 176.53 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 124.46 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8a59e55-f7c1-4e6c-9a20-6d33a6ac0e77")
+		)
+		(instances
+			(project "BluMoonMusicPlayer"
+				(path "/b59e3b46-2496-46d7-a417-c29243701e51"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -6934,6 +7297,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 147.32 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fbed823c-3b8a-412b-b46d-3a92e5e6015c")
+		(property "Reference" "C2"
+			(at 151.13 167.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 151.13 170.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 148.2852 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 147.32 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7cc4d13a-2151-46cb-8b10-97f9e56e7562")
+		)
+		(pin "2"
+			(uuid "d7fa7ec3-6c9b-4f52-881b-4ec6f48d2b7a")
+		)
+		(instances
+			(project "BluMoonMusicPlayer"
+				(path "/b59e3b46-2496-46d7-a417-c29243701e51"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 125.73 102.87 0)
 		(unit 1)
@@ -7008,6 +7453,88 @@
 			(project "BluMoonMusicPlayer"
 				(path "/b59e3b46-2496-46d7-a417-c29243701e51"
 					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 124.46 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ffa59c09-3d17-4f73-b40f-d91c21e8c363")
+		(property "Reference" "C1"
+			(at 128.27 167.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 128.27 170.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 125.4252 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 124.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a70a55bb-3203-430c-8775-81713b866057")
+		)
+		(pin "2"
+			(uuid "dadd112d-c17a-443e-a6b5-bf65d63e1c93")
+		)
+		(instances
+			(project "BluMoonMusicPlayer"
+				(path "/b59e3b46-2496-46d7-a417-c29243701e51"
+					(reference "C1")
 					(unit 1)
 				)
 			)
