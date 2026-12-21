@@ -12,6 +12,9 @@ The design operates on the ESP-32 S3 Supermini, and utilizes a micro SD card for
 
 While a case was originally planned, time constraints made be avoid doing so, and instead focused on designing the PCB. I do plan on reworking the entire design some time in the future, so keep an eye out for that.
 
+## firmware
+the firmware is currently in place as a placeholder in order to test if the devices is functional (test buttons, screen, dfplayer mini, etc...), and is in no way representative of what the project is supposed to be. 
+
 Lastly, a big shoutout to Hack Club for pushing me to create something, even though this project is relatively scuffed, I'm happy that I was able to create something that I might actually be able to use.
 
 USAGE METHOD WILL BE ADDED LATER, AS I'M STILL FIGURING OUT THE BUTTON LAYOUT FOR CONTROLS
